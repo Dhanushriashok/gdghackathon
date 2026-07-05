@@ -1,0 +1,6 @@
+{
+  "name": "AI Parliament Assistant",
+  "description": "Lexis AI: A prestigious AI-powered Parliamentary Assistant for bill summarization, debate preparation, legislative drafting, and constituency grievance classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
